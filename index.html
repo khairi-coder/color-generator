@@ -8,10 +8,27 @@
     <link rel="stylesheet" href="style.css">
 </head>
 
-<body class="bg-black">
+<body class="text-white bg-black">
 
-    <section class="bg-amber-300 w-fit m-auto p-2 rounded">
-        <h1 class="font-extrabold text-center text-black uppercase p-5 mt-5 text-3xl">hue Flow</h1>
+    <section id="nav-bar" class="bg-white flex justify-between px-4 py-2 items-center">
+        <h1 class="font-extrabold text-black uppercase m-1">hue Flow</h1>
+        <nav class="font-extrabold">
+            <button id="home-page-btn" class="px-3 text-black">Home</button>
+            <button id="create-color-btn" class="text-black">create color</button>
+        </nav>
+    </section>
+
+    <section id="home-page" class="flex items-center justify-center text-center min-h-screen">
+        <div>
+            <h1 class="text-center p-5 font-extrabold text-3xl uppercase">Welcome to hue flow</h1>
+            <h2 class="font-bold font-serif text-2xl">Find your next color</h2>
+            <p>One click gives you a fresh RGB color.</p>
+            <button id="start-btn" class="bg-amber-500 p-3 m-5 rounded-2xl font-bold text-2xl">Start
+                Creating</button>
+        </div>
+    </section>
+
+    <section id="create-color" class="bg-amber-300 w-fit m-auto p-2 rounded hidden">
 
         <div class="bg-white rounded w-fit m-auto p-5">
             <div id="card1" class="h-50 w-fit m-auto rounded">

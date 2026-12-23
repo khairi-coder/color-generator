@@ -65,3 +65,22 @@ const refreshBtn = document.querySelector("#refresh-btn");
 refreshBtn.addEventListener("click", function () {
   location.reload();
 });
+
+const homePageBtn = document.querySelector("#home-page-btn");
+const homePage = document.querySelector("#home-page");
+const createColorBtn = document.querySelector("#create-color-btn");
+const createColor = document.querySelector("#create-color");
+
+homePageBtn.addEventListener("click", function () {
+  homePage.classList.remove("hidden");
+  createColor.classList.add("hidden");
+});
+
+createColorBtn.addEventListener("click", function () {
+  createColor.classList.remove("hidden");
+  homePage.classList.add("hidden");
+});
+
+document.querySelector("#start-btn").addEventListener("click", function () {
+  createColorBtn.click();
+});
