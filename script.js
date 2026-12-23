@@ -59,3 +59,9 @@ function addToHistory2(rgb) {
 
   document.querySelector("#history2").appendChild(circle);
 }
+
+const refreshBtn = document.querySelector("#refresh-btn");
+
+refreshBtn.addEventListener("click", function () {
+  location.reload();
+});

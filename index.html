@@ -8,8 +8,8 @@
     <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
-    <h1 class="font-extrabold text-center uppercase p-5 text-3xl">hue Flow</h1>
+<body class="bg-black">
+    <h1 class="font-extrabold text-center text-white uppercase p-5 mt-5 text-3xl">hue Flow</h1>
 
     <div id="card1" class="h-50 w-fit m-auto rounded">
         <p id="rgb-text" class="text-center text-white font-bold text-2xl p-15"></p>
@@ -33,7 +33,13 @@
 
     <div id="history2" class="flex flex-wrap  justify-center items-center gap-5 my-10"></div>
 
-    <script type="module" src="script.js"></script>
+    <div class="flex justify-center my-5">
+        <button id="refresh-btn"
+            class="bg-green-700 text-white text-2xl font-extrabold font-serif px-20 py-5 rounded-full">
+            Refresh color
+        </button>
+
+        <script type="module" src="script.js"></script>
 </body>
 
 </html>
