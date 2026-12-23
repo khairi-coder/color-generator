@@ -9,37 +9,45 @@
 </head>
 
 <body class="bg-black">
-    <h1 class="font-extrabold text-center text-white uppercase p-5 mt-5 text-3xl">hue Flow</h1>
 
-    <div id="card1" class="h-50 w-fit m-auto rounded">
-        <p id="rgb-text" class="text-center text-white font-bold text-2xl p-15"></p>
-    </div>
-    <div class="flex justify-center my-5">
-        <button id="change-btn" class="bg-green-700 text-white font-extrabold font-serif px-10 py-5 rounded-full">
-            Generate color
-        </button>
-    </div>
+    <section class="bg-amber-300 w-fit m-auto p-2 rounded">
+        <h1 class="font-extrabold text-center text-black uppercase p-5 mt-5 text-3xl">hue Flow</h1>
 
-    <div id="history" class="flex flex-wrap justify-center items-center gap-5 my-10"></div>
+        <div class="bg-white rounded w-fit m-auto p-5">
+            <div id="card1" class="h-50 w-fit m-auto rounded">
+                <p id="rgb-text" class="text-center text-white font-bold text-2xl p-15"></p>
+            </div>
+        </div>
+        <div class="flex justify-center my-5">
+            <button id="change-btn" class="bg-green-700 text-white font-extrabold font-serif px-10 py-5 rounded-full">
+                Generate color
+            </button>
+        </div>
 
-    <div id="card2" class="h-50 w-fit m-auto rounded">
-        <p id="rgb-text2" class="text-center text-white font-bold text-2xl p-15"></p>
-    </div>
-    <div class="flex justify-center my-5">
-        <button id="change-btn2" class="bg-green-700 text-white font-extrabold font-serif px-10 py-5 rounded-full">
-            Generate color
-        </button>
-    </div>
+        <div id="history" class="flex flex-wrap justify-center items-center gap-5 my-10"></div>
 
-    <div id="history2" class="flex flex-wrap  justify-center items-center gap-5 my-10"></div>
+        <div class="bg-white rounded w-fit m-auto p-5">
+            <div id="card2" class="h-50 w-fit m-auto rounded">
+                <p id="rgb-text2" class="text-center text-white font-bold text-2xl p-15"></p>
+            </div>
+        </div>
 
-    <div class="flex justify-center my-5">
-        <button id="refresh-btn"
-            class="bg-green-700 text-white text-2xl font-extrabold font-serif px-20 py-5 rounded-full">
-            Refresh color
-        </button>
+        <div class="flex justify-center my-5">
+            <button id="change-btn2" class="bg-green-700 text-white font-extrabold font-serif px-10 py-5 rounded-full">
+                Generate color
+            </button>
+        </div>
 
-        <script type="module" src="script.js"></script>
+        <div id="history2" class="flex flex-wrap  justify-center items-center gap-5 my-10"></div>
+
+        <div class="flex justify-center my-5">
+            <button id="refresh-btn"
+                class="bg-green-700 text-white text-2xl font-extrabold font-serif px-20 py-5 rounded-full">
+                Refresh color
+            </button>
+    </section>
+
+    <script type="module" src="script.js"></script>
 </body>
 
 </html>
