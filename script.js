@@ -18,6 +18,7 @@ button.addEventListener("click", function () {
   card1.style.backgroundColor = rgb;
 
   rgbText.textContent = rgb;
+  addToHistory(rgb);
 });
 
 button2.addEventListener("click", function () {
@@ -31,4 +32,30 @@ button2.addEventListener("click", function () {
   card2.style.backgroundColor = rgb;
 
   rgbText2.textContent = rgb;
+  addToHistory2(rgb);
 });
+
+const historyList = [];
+
+function addToHistory(rgb) {
+  historyList.push(rgb);
+  const circle = document.createElement("div");
+  circle.style.width = "40px";
+  circle.style.height = "40px";
+  circle.style.backgroundColor = rgb;
+
+  document.querySelector("#history").appendChild(circle);
+}
+
+const historyList2 = [];
+
+function addToHistory2(rgb) {
+  historyList2.push(rgb);
+
+  const circle = document.createElement("div");
+  circle.style.width = "40px";
+  circle.style.height = "40px";
+  circle.style.backgroundColor = rgb;
+
+  document.querySelector("#history2").appendChild(circle);
+}
